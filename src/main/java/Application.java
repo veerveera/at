@@ -1,14 +1,14 @@
 import animals.Kotik;
 
-public class application {
+public class Application {
     public static void main(String[] args) {
-        Kotik first = new Kotik("Рыжик", "мяу", 5, 4.2);
+        Kotik first = new Kotik("Рыжик", "мяу", 5, 4);
 
         Kotik second = new Kotik();
         second.setName("Кокос");
         second.setVoice("мяу");
         second.setSatiety(3);
-        second.setWeight(3.8);
+        second.setWeight(4);
 
         String[] day = first.liveAnotherDay();
         for (String line : day) {

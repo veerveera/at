@@ -4,11 +4,11 @@ public class Kotik {
     private String name;
     private String voice;
     private int satiety;
-    private double weight;
+    private int weight;
     private static int count = 0;
     private static final int METHODS = 5;
 
-    public Kotik(String name, String voice, int satiety, double weight) {
+    public Kotik(String name, String voice, int satiety, int weight) {
         this.name = name;
         this.voice = voice;
         this.satiety = satiety;
@@ -17,7 +17,7 @@ public class Kotik {
     }
 
     public Kotik() {
-        this("Без имени", "мяу", 0, 0.0);
+        this("Без имени", "мяу", 0, 0);
     }
 
     public String getName() {
@@ -32,7 +32,7 @@ public class Kotik {
         return satiety;
     }
 
-    public double getWeight() {
+    public int getWeight() {
         return weight;
     }
 
@@ -52,7 +52,7 @@ public class Kotik {
         this.satiety = satiety;
     }
 
-    public void setWeight(double weight) {
+    public void setWeight(int weight) {
         this.weight = weight;
     }
 
