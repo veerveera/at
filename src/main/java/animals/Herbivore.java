@@ -7,10 +7,10 @@ public abstract class Herbivore extends Animal {
     @Override
     public void eat(Food food) {
         if (food instanceof Grass) {
-            increaseSatiety(food.getEnergy());
-            System.out.println(getClass().getSimpleName() + " ест траву. Сытость: " + getSatiety());
+            satiety += food.getEnergy();
+            System.out.println("Травоядное поело траву. Сытость: " + satiety);
         } else {
-            System.out.println(getClass().getSimpleName() + " не ест мясо, это травоядное!");
+            System.out.println("Травоядное не ест мясо!");
         }
     }
 }
